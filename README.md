@@ -103,4 +103,4 @@ fcmt -n "用户名" -e "email@example.com"
 
 ## License
 
-MIT
+MIT + NO CLAUDE License (MITNC-1.0)
